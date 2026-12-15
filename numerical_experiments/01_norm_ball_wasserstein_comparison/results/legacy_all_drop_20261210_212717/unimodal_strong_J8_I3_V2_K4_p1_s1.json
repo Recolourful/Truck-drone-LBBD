@@ -1,0 +1,112 @@
+{
+  "case": "unimodal_strong_J8_I3_V2_K4",
+  "method": "p1",
+  "seed": 1,
+  "status_label": "optimal",
+  "runtime_seconds": 0.497381300010602,
+  "limit_seconds": 3600.0,
+  "risk_parameters": {
+    "rho": 0.3,
+    "epsilon": 0.9,
+    "gamma": 0.2,
+    "psi": 0.0,
+    "radius": 0.6651089077140095
+  },
+  "solver_result": {
+    "status": 2,
+    "objective": 115.1848096572818,
+    "bound": 115.18480965728168,
+    "gap": 1.1103694386209592e-15,
+    "policy": {
+      "y": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "z": [
+        [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "q": [
+      8.55963152782806,
+      8.551814498107433,
+      8.372572910637018,
+      8.250214795353031
+    ],
+    "runtime": 0.4969571000110591,
+    "convergence": [
+      {
+        "iteration": 1,
+        "lower": 115.1146824690345,
+        "upper": 158.9239366653759,
+        "seconds": 0.25107800000114366,
+        "new_cuts": 4
+      },
+      {
+        "iteration": 2,
+        "lower": 115.15045316285,
+        "upper": 131.36258417166357,
+        "seconds": 0.35605760000180453,
+        "new_cuts": 4
+      },
+      {
+        "iteration": 3,
+        "lower": 115.15729816649718,
+        "upper": 126.28378832941098,
+        "seconds": 0.4446112000005087,
+        "new_cuts": 4
+      },
+      {
+        "iteration": 4,
+        "lower": 115.18480965728168,
+        "upper": 115.1848096572818,
+        "seconds": 0.4969515999982832,
+        "new_cuts": 0
+      }
+    ],
+    "iterations": 4,
+    "subproblems": 32,
+    "cache_hits": 12,
+    "logic_cuts": 12
+  },
+  "second_stage_cancellation": true,
+  "log_file": "unimodal_strong_J8_I3_V2_K4_p1_s1.log"
+}

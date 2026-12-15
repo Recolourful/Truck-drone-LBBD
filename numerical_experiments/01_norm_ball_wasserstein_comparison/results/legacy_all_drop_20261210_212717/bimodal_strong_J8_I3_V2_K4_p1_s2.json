@@ -1,0 +1,126 @@
+{
+  "case": "bimodal_strong_J8_I3_V2_K4",
+  "method": "p1",
+  "seed": 2,
+  "status_label": "optimal",
+  "runtime_seconds": 0.613726299998234,
+  "limit_seconds": 3600.0,
+  "risk_parameters": {
+    "rho": 0.3,
+    "epsilon": 0.9,
+    "gamma": 0.2,
+    "psi": 0.0,
+    "radius": 1.4659680127925794
+  },
+  "solver_result": {
+    "status": 2,
+    "objective": 115.62908242143851,
+    "bound": 115.62908242143837,
+    "gap": 1.2290035013342979e-15,
+    "policy": {
+      "y": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "z": [
+        [
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "q": [
+      8.122829652835208,
+      9.547296229502763,
+      8.107740679959988,
+      9.36216141341356
+    ],
+    "runtime": 0.6132475000049453,
+    "convergence": [
+      {
+        "iteration": 1,
+        "lower": 115.47900529204617,
+        "upper": 188.47813931367932,
+        "seconds": 0.26323100000445265,
+        "new_cuts": 4
+      },
+      {
+        "iteration": 2,
+        "lower": 115.49255851546764,
+        "upper": 140.01145213025484,
+        "seconds": 0.3432996000046842,
+        "new_cuts": 4
+      },
+      {
+        "iteration": 3,
+        "lower": 115.52459925396397,
+        "upper": 140.01145213025484,
+        "seconds": 0.44319970000651665,
+        "new_cuts": 4
+      },
+      {
+        "iteration": 4,
+        "lower": 115.53739742336325,
+        "upper": 122.25282908466374,
+        "seconds": 0.4953811000013957,
+        "new_cuts": 2
+      },
+      {
+        "iteration": 5,
+        "lower": 115.61597092794227,
+        "upper": 122.25282908466374,
+        "seconds": 0.5680891000083648,
+        "new_cuts": 2
+      },
+      {
+        "iteration": 6,
+        "lower": 115.62908242143837,
+        "upper": 115.62908242143851,
+        "seconds": 0.6132416000036756,
+        "new_cuts": 0
+      }
+    ],
+    "iterations": 6,
+    "subproblems": 48,
+    "cache_hits": 20,
+    "logic_cuts": 16
+  },
+  "second_stage_cancellation": true,
+  "log_file": "bimodal_strong_J8_I3_V2_K4_p1_s2.log"
+}

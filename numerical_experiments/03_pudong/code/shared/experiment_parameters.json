@@ -1,0 +1,69 @@
+{
+  "calibration": {
+    "raw_weather_records": 8628,
+    "missing_wind_speed_records": 0,
+    "valid_wind_records": 8394,
+    "p1_beta_l1": 0.05,
+    "p2_beta_l1": 0.025,
+    "p2_beta_linf": 0.025,
+    "radii_by_K": {
+      "4": {
+        "p1": {
+          "gamma": 0.05929358956306114
+        },
+        "p2": {
+          "gamma": 0.0646246222501596,
+          "psi": 0.01853639304918496
+        }
+      },
+      "8": {
+        "p1": {
+          "gamma": 0.061743395136509
+        },
+        "p2": {
+          "gamma": 0.0646246222501596,
+          "psi": 0.019618514715194785
+        }
+      },
+      "16": {
+        "p1": {
+          "gamma": 0.08731834678901203
+        },
+        "p2": {
+          "gamma": 0.08731834678901203,
+          "psi": 0.020643991183556445
+        }
+      },
+      "32": {
+        "p1": {
+          "gamma": 0.123486790273018
+        },
+        "p2": {
+          "gamma": 0.123486790273018,
+          "psi": 0.02162088398616481
+        }
+      }
+    },
+    "weather_source": "583211-99999-2021",
+    "weather_sha256": "b33bf6f005b6f7a7edd29fd2748079f69a53796b00faad0c529ece648412db4b",
+    "valid_wind_speed_records": 8628
+  },
+  "operations": {
+    "horizon_min": 1440.0,
+    "endurance_min": 40.0,
+    "truck_speed_ms": 15.0,
+    "truck_cost_per_hour": 108.0,
+    "drone_cost_per_hour": 5.76,
+    "service_radius_km": 30.0,
+    "truck_fixed_cost": 300.0,
+    "loaded_airspeed_ms": 20.0,
+    "empty_airspeed_ms": 20.0,
+    "penalties": {
+      "legacy_rate_time_unit": "hours",
+      "early_cost_per_min": null,
+      "late_cost_per_min": null,
+      "unassigned_cost_per_customer": null,
+      "cancellation_cost_per_customer": null
+    }
+  }
+}

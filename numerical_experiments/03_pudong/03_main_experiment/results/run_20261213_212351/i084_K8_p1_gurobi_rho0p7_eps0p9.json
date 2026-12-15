@@ -1,0 +1,21 @@
+{
+  "instance": "i084_K8",
+  "flight_matrix_sha256": "da4c910c8634b6268837cac38ba9eeabd1e3ae7b659967b033cf39feb1606e8d",
+  "input_sha256": "361f27a011d5a620006d2aac01674eba2bf3f73b39172e72b67dc89e35fe8097",
+  "method": "p1",
+  "algorithm": "gurobi",
+  "risk_parameters": {
+    "rho": 0.7,
+    "epsilon": 0.9,
+    "gamma": 0.061743395136509,
+    "psi": 0.0,
+    "radius": 0.0
+  },
+  "seed": 0,
+  "threads": 0,
+  "time_limit_seconds": 3600.0,
+  "runtime_seconds": 203.00021040000138,
+  "status_label": "error",
+  "error": "GurobiError(10001, 'Out of memory')",
+  "log_file": null
+}

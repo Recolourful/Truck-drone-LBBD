@@ -1,0 +1,521 @@
+PID 25724, user 32663, G:\anaconda\python.exe, Gurobi (13, 0, 0)
+Set parameter LicenseID to value 2757430
+1/216 i011 baseline 1 main_experiment status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+2/216 i011 truck_fixed 0.8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+3/216 i011 truck_fixed 1.2 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+4/216 i011 truck_time 0.8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+5/216 i011 truck_time 1.2 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+6/216 i011 drone_time 0.8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+7/216 i011 drone_time 1.2 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+8/216 i011 early 0.8 solved status=2 gap=0.000%
+9/216 i011 early 1.2 baseline_certificate status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+10/216 i011 late 0.8 solved status=2 gap=0.000%
+11/216 i011 late 1.2 baseline_certificate status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+12/216 i011 unserved 0.8 solved status=2 gap=0.000%
+13/216 i011 unserved 1.2 baseline_certificate status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+14/216 i011 service_radius 8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+15/216 i011 service_radius 10 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+16/216 i011 service_radius 12 solved status=2 gap=0.000%
+17/216 i011 service_radius 16 baseline_certificate status=2 gap=0.000%
+18/216 i011 service_radius 20 baseline_certificate status=2 gap=0.000%
+19/216 i012 baseline 1 main_experiment status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+20/216 i012 truck_fixed 0.8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+21/216 i012 truck_fixed 1.2 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+22/216 i012 truck_time 0.8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+23/216 i012 truck_time 1.2 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+24/216 i012 drone_time 0.8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+25/216 i012 drone_time 1.2 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+26/216 i012 early 0.8 solved status=2 gap=0.000%
+27/216 i012 early 1.2 baseline_certificate status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+28/216 i012 late 0.8 solved status=2 gap=0.000%
+29/216 i012 late 1.2 baseline_certificate status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+30/216 i012 unserved 0.8 solved status=2 gap=0.000%
+31/216 i012 unserved 1.2 baseline_certificate status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+32/216 i012 service_radius 8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+33/216 i012 service_radius 10 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+34/216 i012 service_radius 12 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+35/216 i012 service_radius 16 solved status=2 gap=0.000%
+36/216 i012 service_radius 20 baseline_certificate status=2 gap=0.000%
+37/216 i013 baseline 1 main_experiment status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+38/216 i013 truck_fixed 0.8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+39/216 i013 truck_fixed 1.2 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+40/216 i013 truck_time 0.8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+41/216 i013 truck_time 1.2 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+42/216 i013 drone_time 0.8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+43/216 i013 drone_time 1.2 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+44/216 i013 early 0.8 solved status=2 gap=0.000%
+45/216 i013 early 1.2 baseline_certificate status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+46/216 i013 late 0.8 solved status=2 gap=0.000%
+47/216 i013 late 1.2 baseline_certificate status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+48/216 i013 unserved 0.8 solved status=2 gap=0.000%
+49/216 i013 unserved 1.2 baseline_certificate status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+50/216 i013 service_radius 8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+51/216 i013 service_radius 10 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+52/216 i013 service_radius 12 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+53/216 i013 service_radius 16 solved status=2 gap=0.000%
+54/216 i013 service_radius 20 baseline_certificate status=2 gap=0.000%
+55/216 i031 baseline 1 main_experiment status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+56/216 i031 truck_fixed 0.8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+57/216 i031 truck_fixed 1.2 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+58/216 i031 truck_time 0.8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+59/216 i031 truck_time 1.2 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+60/216 i031 drone_time 0.8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+61/216 i031 drone_time 1.2 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+62/216 i031 early 0.8 solved status=2 gap=0.000%
+63/216 i031 early 1.2 baseline_certificate status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+64/216 i031 late 0.8 solved status=2 gap=0.000%
+65/216 i031 late 1.2 baseline_certificate status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+66/216 i031 unserved 0.8 solved status=2 gap=0.000%
+67/216 i031 unserved 1.2 baseline_certificate status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+68/216 i031 service_radius 8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+69/216 i031 service_radius 10 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+70/216 i031 service_radius 12 solved status=9 gap=7.396%
+71/216 i031 service_radius 16 baseline_certificate status=2 gap=0.000%
+72/216 i031 service_radius 20 baseline_certificate status=2 gap=0.000%
+73/216 i032 baseline 1 main_experiment status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+74/216 i032 truck_fixed 0.8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+75/216 i032 truck_fixed 1.2 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+76/216 i032 truck_time 0.8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+77/216 i032 truck_time 1.2 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+78/216 i032 drone_time 0.8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+79/216 i032 drone_time 1.2 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+80/216 i032 early 0.8 solved status=2 gap=0.000%
+81/216 i032 early 1.2 baseline_certificate status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+82/216 i032 late 0.8 solved status=2 gap=0.000%
+83/216 i032 late 1.2 baseline_certificate status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+84/216 i032 unserved 0.8 solved status=2 gap=0.000%
+85/216 i032 unserved 1.2 baseline_certificate status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+86/216 i032 service_radius 8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+87/216 i032 service_radius 10 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+88/216 i032 service_radius 12 solved status=2 gap=0.000%
+89/216 i032 service_radius 16 baseline_certificate status=2 gap=0.000%
+90/216 i032 service_radius 20 baseline_certificate status=2 gap=0.000%
+91/216 i033 baseline 1 main_experiment status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+92/216 i033 truck_fixed 0.8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+93/216 i033 truck_fixed 1.2 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+94/216 i033 truck_time 0.8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+95/216 i033 truck_time 1.2 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+96/216 i033 drone_time 0.8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+97/216 i033 drone_time 1.2 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+98/216 i033 early 0.8 solved status=2 gap=0.000%
+99/216 i033 early 1.2 baseline_certificate status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+100/216 i033 late 0.8 solved status=2 gap=0.000%
+101/216 i033 late 1.2 baseline_certificate status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+102/216 i033 unserved 0.8 solved status=2 gap=0.000%
+103/216 i033 unserved 1.2 baseline_certificate status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+104/216 i033 service_radius 8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+105/216 i033 service_radius 10 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+106/216 i033 service_radius 12 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+107/216 i033 service_radius 16 solved status=2 gap=0.000%
+108/216 i033 service_radius 20 baseline_certificate status=2 gap=0.000%
+109/216 i051 baseline 1 main_experiment status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+110/216 i051 truck_fixed 0.8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+111/216 i051 truck_fixed 1.2 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+112/216 i051 truck_time 0.8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+113/216 i051 truck_time 1.2 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+114/216 i051 drone_time 0.8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+115/216 i051 drone_time 1.2 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+116/216 i051 early 0.8 solved status=2 gap=0.000%
+117/216 i051 early 1.2 baseline_certificate status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+118/216 i051 late 0.8 solved status=2 gap=0.000%
+119/216 i051 late 1.2 baseline_certificate status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+120/216 i051 unserved 0.8 solved status=2 gap=0.000%
+121/216 i051 unserved 1.2 baseline_certificate status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+122/216 i051 service_radius 8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+123/216 i051 service_radius 10 solved status=9 gap=5.382%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+124/216 i051 service_radius 12 solved status=2 gap=0.000%
+125/216 i051 service_radius 16 baseline_certificate status=2 gap=0.000%
+126/216 i051 service_radius 20 baseline_certificate status=2 gap=0.000%
+127/216 i052 baseline 1 main_experiment status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+128/216 i052 truck_fixed 0.8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+129/216 i052 truck_fixed 1.2 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+130/216 i052 truck_time 0.8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+131/216 i052 truck_time 1.2 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+132/216 i052 drone_time 0.8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+133/216 i052 drone_time 1.2 solved status=9 gap=0.434%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+134/216 i052 early 0.8 solved status=2 gap=0.000%
+135/216 i052 early 1.2 baseline_certificate status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+136/216 i052 late 0.8 solved status=2 gap=0.000%
+137/216 i052 late 1.2 baseline_certificate status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+138/216 i052 unserved 0.8 solved status=2 gap=0.000%
+139/216 i052 unserved 1.2 baseline_certificate status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+140/216 i052 service_radius 8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+141/216 i052 service_radius 10 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+142/216 i052 service_radius 12 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+143/216 i052 service_radius 16 solved status=2 gap=0.000%
+144/216 i052 service_radius 20 baseline_certificate status=2 gap=0.000%
+145/216 i053 baseline 1 main_experiment status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+146/216 i053 truck_fixed 0.8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+147/216 i053 truck_fixed 1.2 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+148/216 i053 truck_time 0.8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+149/216 i053 truck_time 1.2 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+150/216 i053 drone_time 0.8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+151/216 i053 drone_time 1.2 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+152/216 i053 early 0.8 solved status=2 gap=0.000%
+153/216 i053 early 1.2 baseline_certificate status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+154/216 i053 late 0.8 solved status=2 gap=0.000%
+155/216 i053 late 1.2 baseline_certificate status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+156/216 i053 unserved 0.8 solved status=2 gap=0.000%
+157/216 i053 unserved 1.2 baseline_certificate status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+158/216 i053 service_radius 8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+159/216 i053 service_radius 10 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+160/216 i053 service_radius 12 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+161/216 i053 service_radius 16 solved status=2 gap=0.000%
+162/216 i053 service_radius 20 baseline_certificate status=2 gap=0.000%
+163/216 i091 baseline 1 main_experiment status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+164/216 i091 truck_fixed 0.8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+165/216 i091 truck_fixed 1.2 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+166/216 i091 truck_time 0.8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+167/216 i091 truck_time 1.2 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+168/216 i091 drone_time 0.8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+169/216 i091 drone_time 1.2 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+170/216 i091 early 0.8 solved status=2 gap=0.000%
+171/216 i091 early 1.2 baseline_certificate status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+172/216 i091 late 0.8 solved status=2 gap=0.000%
+173/216 i091 late 1.2 baseline_certificate status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+174/216 i091 unserved 0.8 solved status=2 gap=0.000%
+175/216 i091 unserved 1.2 baseline_certificate status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+176/216 i091 service_radius 8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+177/216 i091 service_radius 10 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+178/216 i091 service_radius 12 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+179/216 i091 service_radius 16 solved status=2 gap=0.000%
+180/216 i091 service_radius 20 baseline_certificate status=2 gap=0.000%
+181/216 i092 baseline 1 main_experiment status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+182/216 i092 truck_fixed 0.8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+183/216 i092 truck_fixed 1.2 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+184/216 i092 truck_time 0.8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+185/216 i092 truck_time 1.2 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+186/216 i092 drone_time 0.8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+187/216 i092 drone_time 1.2 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+188/216 i092 early 0.8 solved status=2 gap=0.000%
+189/216 i092 early 1.2 baseline_certificate status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+190/216 i092 late 0.8 solved status=2 gap=0.000%
+191/216 i092 late 1.2 baseline_certificate status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+192/216 i092 unserved 0.8 solved status=2 gap=0.000%
+193/216 i092 unserved 1.2 baseline_certificate status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+194/216 i092 service_radius 8 solved status=9 gap=4.366%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+195/216 i092 service_radius 10 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+196/216 i092 service_radius 12 solved status=2 gap=0.000%
+197/216 i092 service_radius 16 baseline_certificate status=2 gap=0.000%
+198/216 i092 service_radius 20 baseline_certificate status=2 gap=0.000%
+199/216 i093 baseline 1 main_experiment status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+200/216 i093 truck_fixed 0.8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+201/216 i093 truck_fixed 1.2 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+202/216 i093 truck_time 0.8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+203/216 i093 truck_time 1.2 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+204/216 i093 drone_time 0.8 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+205/216 i093 drone_time 1.2 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+206/216 i093 early 0.8 solved status=2 gap=0.000%
+207/216 i093 early 1.2 baseline_certificate status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+208/216 i093 late 0.8 solved status=2 gap=0.000%
+209/216 i093 late 1.2 baseline_certificate status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+210/216 i093 unserved 0.8 solved status=2 gap=0.000%
+211/216 i093 unserved 1.2 baseline_certificate status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+212/216 i093 service_radius 8 solved status=9 gap=0.076%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+213/216 i093 service_radius 10 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+214/216 i093 service_radius 12 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+215/216 i093 service_radius 16 solved status=2 gap=0.000%
+216/216 i093 service_radius 20 baseline_certificate status=2 gap=0.000%
+Completed 216 operational sensitivity records in D:\Study\T-D\revision_20261202\truck-drone-all-drop\numerical_experiments\03_pudong\06_operational_sensitivity\results\pudong_operations

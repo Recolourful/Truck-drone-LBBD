@@ -1,0 +1,66 @@
+
+Gurobi 13.0.0 (win64) logging started Fri Dec 11 11:28:28 2026
+
+Set parameter LogFile to value "D:\Study\T-D\revision_20261202\truck-drone-all-drop\numerical_experiments\02_shangchuan\03_main_experiment\results\run_20261210_223642\i023_K8_p1_lbbd_bb_rho0p7_eps0p9.log"
+Set parameter Seed to value 0
+Set parameter MIPGap to value 0
+Set parameter MIPGapAbs to value 1e-07
+Set parameter FeasibilityTol to value 1e-08
+Set parameter IntFeasTol to value 1e-08
+Set parameter LazyConstraints to value 1
+Set parameter TimeLimit to value 3600
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26300.2))
+
+CPU model: Intel(R) Core(TM) i7-10875H CPU @ 2.30GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+TimeLimit  3600
+FeasibilityTol  1e-08
+IntFeasTol  1e-08
+MIPGap  0
+MIPGapAbs  1e-07
+LogToConsole  0
+LazyConstraints  1
+
+Optimize a model with 3879 rows, 2175 columns and 12179 nonzeros (Min)
+Model fingerprint: 0x50c587aa
+Model has 319 linear objective coefficients and an objective constant of 1.6868999999999999e+03
+Variable types: 1875 continuous, 300 integer (300 binary)
+Coefficient statistics:
+  Matrix range     [3e-01, 2e+02]
+  Objective range  [4e-02, 4e+02]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+03]
+Found heuristic solution: objective 1686.9000000
+Presolve removed 3378 rows and 1647 columns
+Presolve time: 0.01s
+Presolved: 501 rows, 528 columns, 2541 nonzeros
+Variable types: 391 continuous, 137 integer (137 binary)
+
+Root relaxation: objective 1.415489e+03, 349 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 1415.48898    0    3 1686.90000 1415.48898  16.1%     -    0s
+H    0     0                    1462.3673351 1415.48898  3.21%     -    0s
+     0     0 1428.87091    0    5 1462.36734 1428.87091  2.29%     -    0s
+     0     0 1428.87091    0    1 1462.36734 1428.87091  2.29%     -    0s
+     0     0     cutoff    0      1462.36734 1462.36734  0.00%     -    0s
+
+Cutting planes:
+  Gomory: 1
+  Implied bound: 8
+  Clique: 1
+  StrongCG: 1
+
+Explored 1 nodes (442 simplex iterations) in 0.30 seconds (0.01 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 3: 1462.37 1633.67 1686.9 
+
+Optimal solution found (tolerance 0.00e+00)
+Best objective 1.462367335130e+03, best bound 1.462367335130e+03, gap 0.0000%
+
+User-callback calls 277, time in user-callback 0.27 sec

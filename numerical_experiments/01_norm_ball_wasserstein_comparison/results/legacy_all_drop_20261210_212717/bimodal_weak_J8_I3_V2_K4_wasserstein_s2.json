@@ -1,0 +1,105 @@
+{
+  "case": "bimodal_weak_J8_I3_V2_K4",
+  "method": "wasserstein",
+  "seed": 2,
+  "status_label": "optimal",
+  "runtime_seconds": 0.32660739999846555,
+  "limit_seconds": 3600.0,
+  "risk_parameters": {
+    "rho": 0.3,
+    "epsilon": 0.9,
+    "gamma": 0.2,
+    "psi": 0.0,
+    "radius": 0.2931936025585158
+  },
+  "solver_result": {
+    "status": 2,
+    "objective": 113.83750068016022,
+    "bound": 113.83750068016022,
+    "gap": 0.0,
+    "policy": {
+      "y": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "z": [
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "q": [
+      7.125714960326263,
+      7.162974663060368,
+      7.125804515003665,
+      7.159249651428809
+    ],
+    "runtime": 0.32565999998769257,
+    "convergence": [
+      {
+        "iteration": 1,
+        "lower": 113.80276828741535,
+        "upper": 127.53067034923691,
+        "seconds": 0.21148539999558125,
+        "new_cuts": 4
+      },
+      {
+        "iteration": 2,
+        "lower": 113.82041128513333,
+        "upper": 113.87905124136846,
+        "seconds": 0.267724499994074,
+        "new_cuts": 4
+      },
+      {
+        "iteration": 3,
+        "lower": 113.83750068016047,
+        "upper": 113.83750068016022,
+        "seconds": 0.32565459999023005,
+        "new_cuts": 0
+      }
+    ],
+    "iterations": 3,
+    "subproblems": 24,
+    "cache_hits": 8,
+    "logic_cuts": 8
+  },
+  "second_stage_cancellation": true,
+  "log_file": "bimodal_weak_J8_I3_V2_K4_wasserstein_s2.log"
+}

@@ -1,0 +1,183 @@
+PID 38620, user 32663, G:\anaconda\python.exe, Gurobi (13, 0, 0)
+Set parameter LicenseID to value 2757430
+1/72 i011 baseline 1 main_experiment status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+2/72 i011 endurance 10 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+3/72 i011 endurance 15 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+4/72 i011 endurance 20 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+5/72 i011 endurance 25 solved status=2 gap=0.000%
+6/72 i011 endurance 30 baseline_certificate status=2 gap=0.000%
+7/72 i012 baseline 1 main_experiment status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+8/72 i012 endurance 10 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+9/72 i012 endurance 15 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+10/72 i012 endurance 20 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+11/72 i012 endurance 25 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+12/72 i012 endurance 30 solved status=2 gap=0.000%
+13/72 i013 baseline 1 main_experiment status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+14/72 i013 endurance 10 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+15/72 i013 endurance 15 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+16/72 i013 endurance 20 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+17/72 i013 endurance 25 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+18/72 i013 endurance 30 solved status=2 gap=0.000%
+19/72 i031 baseline 1 main_experiment status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+20/72 i031 endurance 10 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+21/72 i031 endurance 15 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+22/72 i031 endurance 20 solved status=2 gap=0.000%
+23/72 i031 endurance 25 baseline_certificate status=2 gap=0.000%
+24/72 i031 endurance 30 baseline_certificate status=2 gap=0.000%
+25/72 i032 baseline 1 main_experiment status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+26/72 i032 endurance 10 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+27/72 i032 endurance 15 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+28/72 i032 endurance 20 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+29/72 i032 endurance 25 solved status=2 gap=0.000%
+30/72 i032 endurance 30 baseline_certificate status=2 gap=0.000%
+31/72 i033 baseline 1 main_experiment status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+32/72 i033 endurance 10 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+33/72 i033 endurance 15 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+34/72 i033 endurance 20 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+35/72 i033 endurance 25 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+36/72 i033 endurance 30 solved status=2 gap=0.000%
+37/72 i051 baseline 1 main_experiment status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+38/72 i051 endurance 10 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+39/72 i051 endurance 15 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+40/72 i051 endurance 20 solved status=9 gap=1.589%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+41/72 i051 endurance 25 solved status=2 gap=0.000%
+42/72 i051 endurance 30 baseline_certificate status=2 gap=0.000%
+43/72 i052 baseline 1 main_experiment status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+44/72 i052 endurance 10 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+45/72 i052 endurance 15 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+46/72 i052 endurance 20 solved status=9 gap=1.503%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+47/72 i052 endurance 25 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+48/72 i052 endurance 30 solved status=2 gap=0.000%
+49/72 i053 baseline 1 main_experiment status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+50/72 i053 endurance 10 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+51/72 i053 endurance 15 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+52/72 i053 endurance 20 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+53/72 i053 endurance 25 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+54/72 i053 endurance 30 solved status=2 gap=0.000%
+55/72 i091 baseline 1 main_experiment status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+56/72 i091 endurance 10 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+57/72 i091 endurance 15 solved status=9 gap=1.669%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+58/72 i091 endurance 20 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+59/72 i091 endurance 25 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+60/72 i091 endurance 30 solved status=2 gap=0.000%
+61/72 i092 baseline 1 main_experiment status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+62/72 i092 endurance 10 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+63/72 i092 endurance 15 solved status=9 gap=2.771%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+64/72 i092 endurance 20 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+65/72 i092 endurance 25 solved status=2 gap=0.000%
+66/72 i092 endurance 30 baseline_certificate status=2 gap=0.000%
+67/72 i093 baseline 1 main_experiment status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+68/72 i093 endurance 10 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+69/72 i093 endurance 15 solved status=9 gap=5.852%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+70/72 i093 endurance 20 solved status=9 gap=0.071%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+71/72 i093 endurance 25 solved status=2 gap=0.000%
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 0
+72/72 i093 endurance 30 solved status=2 gap=0.000%
+Completed 72 operational sensitivity records in D:\Study\T-D\revision_20261202\truck-drone-all-drop\numerical_experiments\03_pudong\06_operational_sensitivity\results\pudong_endurance

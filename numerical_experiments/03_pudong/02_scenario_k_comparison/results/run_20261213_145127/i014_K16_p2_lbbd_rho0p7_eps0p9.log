@@ -1,0 +1,68 @@
+
+Gurobi 13.0.0 (win64) logging started Sun Dec 13 14:52:31 2026
+
+Set parameter LogFile to value "D:\Study\T-D\revision_20261202\truck-drone-all-drop\numerical_experiments\03_pudong\02_scenario_k_comparison\results\run_20261213_145127\i014_K16_p2_lbbd_rho0p7_eps0p9.log"
+Set parameter Seed to value 0
+Set parameter MIPGap to value 0
+Set parameter MIPGapAbs to value 1e-07
+Set parameter FeasibilityTol to value 1e-08
+Set parameter IntFeasTol to value 1e-08
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26300.2))
+
+CPU model: Intel(R) Core(TM) i7-10875H CPU @ 2.30GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+TimeLimit  60
+FeasibilityTol  1e-08
+IntFeasTol  1e-08
+MIPGap  0
+MIPGapAbs  1e-07
+LogToConsole  0
+
+Optimize a model with 4598 rows, 4049 columns and 20324 nonzeros (Min)
+Model fingerprint: 0x1bae3984
+Model has 337 linear objective coefficients and an objective constant of 16500
+Variable types: 3779 continuous, 270 integer (270 binary)
+Coefficient statistics:
+  Matrix range     [3e-01, 8e+02]
+  Objective range  [2e-03, 8e+02]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+03]
+Found heuristic solution: objective 16500.000000
+Presolve removed 4257 rows and 3698 columns
+Presolve time: 0.02s
+Presolved: 341 rows, 351 columns, 5726 nonzeros
+Variable types: 80 continuous, 271 integer (270 binary)
+
+Root relaxation: objective 7.274187e+02, 396 iterations, 0.01 seconds (0.01 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  727.41870    0   42 16500.0000  727.41870  95.6%     -    0s
+H    0     0                    2912.2396083  727.41870  75.0%     -    0s
+H    0     0                    2164.5285868  727.41870  66.4%     -    0s
+H    0     0                    1559.1250057  727.41870  53.3%     -    0s
+     0     0  835.51483    0   32 1559.12501  835.51483  46.4%     -    0s
+     0     0  932.35273    0   47 1559.12501  932.35273  40.2%     -    0s
+H    0     0                    1124.0729975  932.47855  17.0%     -    0s
+     0     0  932.47855    0   48 1124.07300  932.47855  17.0%     -    0s
+H    0     0                     980.2481967  932.47855  4.87%     -    0s
+H    0     0                     979.6183041  932.47855  4.81%     -    0s
+H    0     0                     978.9720623  932.47855  4.75%     -    0s
+H    0     0                     978.8408255  932.47855  4.74%     -    0s
+
+Cutting planes:
+  Gomory: 7
+  MIR: 1
+  GUB cover: 1
+
+Explored 1 nodes (572 simplex iterations) in 0.24 seconds (0.16 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 9: 978.841 978.972 979.618 ... 16500
+
+Optimal solution found (tolerance 0.00e+00)
+Best objective 9.788408255173e+02, best bound 9.788408255173e+02, gap 0.0000%

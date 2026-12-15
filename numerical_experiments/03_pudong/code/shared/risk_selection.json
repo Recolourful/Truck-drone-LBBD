@@ -1,0 +1,10 @@
+{
+  "K": 8,
+  "rho": 0.7,
+  "epsilon": 0.9,
+  "reason": "Retain rho=0.70 and epsilon=0.90. The three final K=8 P1 cases retain the same centers, assignments and scenario costs at the baseline and nearby higher risk settings. The completed matched multiple-K comparison also used this pair.",
+  "summary": "01_parameter_sensitivity\\results\\final_cases_sensitivity\\summary.csv",
+  "summary_sha256": "fc449913a433c395eaa0ddd63c2c3c29d8b60263fd41374c718dc56850a2202e",
+  "parameters_sha256": "7a2465d5cbda2782597d7e7d5cd761eb705b98c1f493bf12629a34af933f2acf",
+  "catalog_sha256": "cc3e248d95e0adbce046a185bd49a248c9a695d9f0ca696ec294c5558bfc68ee"
+}

@@ -1,0 +1,173 @@
+
+Gurobi 13.0.0 (win64) logging started Thu Dec 10 22:01:10 2026
+
+Set parameter LogFile to value "D:\Study\T-D\revision_20261202\truck-drone-all-drop\numerical_experiments\01_norm_ball_wasserstein_comparison\results\legacy_all_drop_20261210_212717\unimodal_weak_J8_I3_V2_K8_p1_s0.log"
+Set parameter Seed to value 0
+Set parameter MIPGap to value 0
+Set parameter MIPGapAbs to value 1e-07
+Set parameter FeasibilityTol to value 1e-08
+Set parameter IntFeasTol to value 1e-08
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26300.2))
+
+CPU model: Intel(R) Core(TM) i7-10875H CPU @ 2.30GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+TimeLimit  60
+FeasibilityTol  1e-08
+IntFeasTol  1e-08
+MIPGap  0
+MIPGapAbs  1e-07
+LogToConsole  0
+
+Optimize a model with 315 rows, 281 columns and 1272 nonzeros (Min)
+Model fingerprint: 0x39ecb111
+Model has 49 linear objective coefficients and an objective constant of 1440
+Variable types: 251 continuous, 30 integer (30 binary)
+Coefficient statistics:
+  Matrix range     [7e-01, 3e+02]
+  Objective range  [4e-02, 2e+02]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+02]
+Found heuristic solution: objective 1440.0000000
+Presolve removed 227 rows and 200 columns
+Presolve time: 0.00s
+Presolved: 88 rows, 81 columns, 474 nonzeros
+Variable types: 51 continuous, 30 integer (30 binary)
+
+Root relaxation: objective 7.735943e+01, 87 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   77.35943    0   13 1440.00000   77.35943  94.6%     -    0s
+H    0     0                     418.9689307   77.35943  81.5%     -    0s
+H    0     0                     294.1404401   77.35943  73.7%     -    0s
+H    0     0                     117.0325061   77.35943  33.9%     -    0s
+H    0     0                     114.6025355   77.35943  32.5%     -    0s
+H    0     0                     114.1931497   77.35943  32.3%     -    0s
+*    0     0               0     113.7996089  113.79961  0.00%     -    0s
+
+Cutting planes:
+  Gomory: 1
+  Mod-K: 1
+
+Explored 1 nodes (100 simplex iterations) in 0.01 seconds (0.00 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 7: 113.8 114.193 114.603 ... 1440
+
+Optimal solution found (tolerance 0.00e+00)
+Best objective 1.137996089380e+02, best bound 1.137996089380e+02, gap 0.0000%
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26300.2))
+
+CPU model: Intel(R) Core(TM) i7-10875H CPU @ 2.30GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+TimeLimit  60
+FeasibilityTol  1e-08
+IntFeasTol  1e-08
+MIPGap  0
+MIPGapAbs  1e-07
+LogToConsole  0
+
+Optimize a model with 323 rows, 281 columns and 1328 nonzeros (Min)
+Model fingerprint: 0xbf30756b
+Model has 49 linear objective coefficients and an objective constant of 1440
+Variable types: 251 continuous, 30 integer (30 binary)
+Coefficient statistics:
+  Matrix range     [7e-01, 3e+02]
+  Objective range  [4e-02, 2e+02]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+02]
+
+MIP start from previous solve produced solution with objective 126.569 (0.00s)
+MIP start from previous solve produced solution with objective 126.569 (0.00s)
+Loaded MIP start from previous solve with objective 126.569
+
+Presolve removed 227 rows and 200 columns
+Presolve time: 0.00s
+Presolved: 96 rows, 81 columns, 530 nonzeros
+Variable types: 51 continuous, 30 integer (30 binary)
+
+Root relaxation: objective 7.735943e+01, 69 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   77.35943    0   13  126.56903   77.35943  38.9%     -    0s
+H    0     0                     117.0325061   77.35943  33.9%     -    0s
+H    0     0                     114.6025355   77.35943  32.5%     -    0s
+H    0     0                     114.1471662   77.35943  32.2%     -    0s
+H    0     0                     113.8337612  113.81335  0.02%     -    0s
+     0     0  113.81335    0    2  113.83376  113.81335  0.02%     -    0s
+H    0     0                     113.8181982  113.81820  0.00%     -    0s
+     0     0  113.81820    0    2  113.81820  113.81820  0.00%     -    0s
+
+Cutting planes:
+  Gomory: 1
+
+Explored 1 nodes (82 simplex iterations) in 0.01 seconds (0.01 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 6: 113.818 113.834 114.147 ... 126.569
+
+Optimal solution found (tolerance 0.00e+00)
+Best objective 1.138181981807e+02, best bound 1.138181981807e+02, gap 0.0000%
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26300.2))
+
+CPU model: Intel(R) Core(TM) i7-10875H CPU @ 2.30GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+TimeLimit  60
+FeasibilityTol  1e-08
+IntFeasTol  1e-08
+MIPGap  0
+MIPGapAbs  1e-07
+LogToConsole  0
+
+Optimize a model with 331 rows, 281 columns and 1376 nonzeros (Min)
+Model fingerprint: 0x81daa002
+Model has 49 linear objective coefficients and an objective constant of 1440
+Variable types: 251 continuous, 30 integer (30 binary)
+Coefficient statistics:
+  Matrix range     [7e-01, 3e+02]
+  Objective range  [4e-02, 2e+02]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+02]
+
+MIP start from previous solve produced solution with objective 113.88 (0.00s)
+MIP start from previous solve produced solution with objective 113.88 (0.00s)
+Loaded MIP start from previous solve with objective 113.88
+
+Presolve removed 227 rows and 200 columns
+Presolve time: 0.00s
+Presolved: 104 rows, 81 columns, 578 nonzeros
+Variable types: 51 continuous, 30 integer (30 binary)
+
+Root relaxation: objective 7.735943e+01, 92 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   77.35943    0   13  113.88000   77.35943  32.1%     -    0s
+     0     0  113.81841    0    4  113.88000  113.81841  0.05%     -    0s
+H    0     0                     113.8337612  113.82638  0.01%     -    0s
+     0     0     cutoff    0       113.83376  113.83376  0.00%     -    0s
+
+Cutting planes:
+  Gomory: 2
+  MIR: 10
+
+Explored 1 nodes (118 simplex iterations) in 0.01 seconds (0.01 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 2: 113.834 113.88 
+
+Optimal solution found (tolerance 0.00e+00)
+Best objective 1.138337612201e+02, best bound 1.138337612201e+02, gap 0.0000%

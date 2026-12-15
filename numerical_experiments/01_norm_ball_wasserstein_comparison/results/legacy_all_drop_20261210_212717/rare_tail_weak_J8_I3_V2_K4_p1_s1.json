@@ -1,0 +1,105 @@
+{
+  "case": "rare_tail_weak_J8_I3_V2_K4",
+  "method": "p1",
+  "seed": 1,
+  "status_label": "optimal",
+  "runtime_seconds": 0.3065463999955682,
+  "limit_seconds": 3600.0,
+  "risk_parameters": {
+    "rho": 0.3,
+    "epsilon": 0.9,
+    "gamma": 0.2,
+    "psi": 0.0,
+    "radius": 0.3681590416150563
+  },
+  "solver_result": {
+    "status": 2,
+    "objective": 113.84254466756948,
+    "bound": 113.84254466756948,
+    "gap": 0.0,
+    "policy": {
+      "y": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "z": [
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "q": [
+      7.119705395862184,
+      7.192876800826525,
+      7.1208027771560864,
+      7.191634311975918
+    ],
+    "runtime": 0.3060365000128513,
+    "convergence": [
+      {
+        "iteration": 1,
+        "lower": 113.8078871530463,
+        "upper": 127.47562776056276,
+        "seconds": 0.19110550000914373,
+        "new_cuts": 4
+      },
+      {
+        "iteration": 2,
+        "lower": 113.82610450451284,
+        "upper": 113.88874161758352,
+        "seconds": 0.25110890000360087,
+        "new_cuts": 4
+      },
+      {
+        "iteration": 3,
+        "lower": 113.84254466756965,
+        "upper": 113.84254466756948,
+        "seconds": 0.30603060001158156,
+        "new_cuts": 0
+      }
+    ],
+    "iterations": 3,
+    "subproblems": 24,
+    "cache_hits": 8,
+    "logic_cuts": 8
+  },
+  "second_stage_cancellation": true,
+  "log_file": "rare_tail_weak_J8_I3_V2_K4_p1_s1.log"
+}

@@ -1,0 +1,109 @@
+{
+  "case": "unimodal_weak_J8_I3_V2_K8",
+  "method": "wasserstein",
+  "seed": 1,
+  "status_label": "optimal",
+  "runtime_seconds": 0.6104782999900635,
+  "limit_seconds": 3600.0,
+  "risk_parameters": {
+    "rho": 0.3,
+    "epsilon": 0.9,
+    "gamma": 0.2,
+    "psi": 0.0,
+    "radius": 0.17950235033180117
+  },
+  "solver_result": {
+    "status": 2,
+    "objective": 113.83635548505754,
+    "bound": 113.83635548505754,
+    "gap": 0.0,
+    "policy": {
+      "y": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "z": [
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "q": [
+      7.148903476740543,
+      7.142465643324044,
+      7.149334965915614,
+      7.140867880410951,
+      7.125523289624198,
+      7.122451127350814,
+      7.131847833105326,
+      7.1470801990003565
+    ],
+    "runtime": 0.6098948999861022,
+    "convergence": [
+      {
+        "iteration": 1,
+        "lower": 113.80214206985761,
+        "upper": 126.55280690202609,
+        "seconds": 0.3782343999919249,
+        "new_cuts": 8
+      },
+      {
+        "iteration": 2,
+        "lower": 113.82073774072433,
+        "upper": 113.8834298704068,
+        "seconds": 0.5033134999976028,
+        "new_cuts": 8
+      },
+      {
+        "iteration": 3,
+        "lower": 113.83635548505777,
+        "upper": 113.83635548505754,
+        "seconds": 0.6098892999871168,
+        "new_cuts": 0
+      }
+    ],
+    "iterations": 3,
+    "subproblems": 48,
+    "cache_hits": 16,
+    "logic_cuts": 16
+  },
+  "second_stage_cancellation": true,
+  "log_file": "unimodal_weak_J8_I3_V2_K8_wasserstein_s1.log"
+}

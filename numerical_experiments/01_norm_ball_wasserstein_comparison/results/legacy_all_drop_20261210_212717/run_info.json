@@ -1,0 +1,43 @@
+{
+  "input": "D:\\Study\\T-D\\revision_20261202\\truck-drone-all-drop\\numerical_experiments\\01_norm_ball_wasserstein_comparison\\data\\source\\legacy_instance_inputs.json",
+  "input_sha256": "c08a1b61a21e8aa2e4aa5f074ac43d9d935fb8c058cc451e41a11ab437961c5c",
+  "selected_cases": [
+    "bimodal_strong_J8_I3_V2_K16",
+    "bimodal_strong_J8_I3_V2_K32",
+    "bimodal_strong_J8_I3_V2_K4",
+    "bimodal_strong_J8_I3_V2_K8",
+    "bimodal_weak_J8_I3_V2_K16",
+    "bimodal_weak_J8_I3_V2_K32",
+    "bimodal_weak_J8_I3_V2_K4",
+    "bimodal_weak_J8_I3_V2_K8",
+    "rare_tail_strong_J8_I3_V2_K16",
+    "rare_tail_strong_J8_I3_V2_K32",
+    "rare_tail_strong_J8_I3_V2_K4",
+    "rare_tail_strong_J8_I3_V2_K8",
+    "rare_tail_weak_J8_I3_V2_K16",
+    "rare_tail_weak_J8_I3_V2_K32",
+    "rare_tail_weak_J8_I3_V2_K4",
+    "rare_tail_weak_J8_I3_V2_K8",
+    "unimodal_strong_J8_I3_V2_K16",
+    "unimodal_strong_J8_I3_V2_K32",
+    "unimodal_strong_J8_I3_V2_K4",
+    "unimodal_strong_J8_I3_V2_K8",
+    "unimodal_weak_J8_I3_V2_K16",
+    "unimodal_weak_J8_I3_V2_K32",
+    "unimodal_weak_J8_I3_V2_K4",
+    "unimodal_weak_J8_I3_V2_K8"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "model": "allow_drop_lbbd.strengthened",
+  "second_stage_cancellation": true,
+  "records": 144,
+  "gurobi_version": [
+    13,
+    0,
+    0
+  ]
+}

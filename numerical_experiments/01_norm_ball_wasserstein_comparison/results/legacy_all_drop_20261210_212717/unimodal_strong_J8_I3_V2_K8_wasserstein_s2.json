@@ -1,0 +1,116 @@
+{
+  "case": "unimodal_strong_J8_I3_V2_K8",
+  "method": "wasserstein",
+  "seed": 2,
+  "status_label": "optimal",
+  "runtime_seconds": 0.9526291999936802,
+  "limit_seconds": 3600.0,
+  "risk_parameters": {
+    "rho": 0.3,
+    "epsilon": 0.9,
+    "gamma": 0.2,
+    "psi": 0.0,
+    "radius": 0.8975117516590058
+  },
+  "solver_result": {
+    "status": 2,
+    "objective": 115.48599146890724,
+    "bound": 115.48599146890706,
+    "gap": 1.5996841603716468e-15,
+    "policy": {
+      "y": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "z": [
+        [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "q": [
+      8.909131927085582,
+      8.626364506063965,
+      8.926156256029799,
+      8.554880379334008,
+      8.013333335054767,
+      7.90369335862124,
+      8.194697032555723,
+      8.83349147818194
+    ],
+    "runtime": 0.9520944999967469,
+    "convergence": [
+      {
+        "iteration": 1,
+        "lower": 115.41272330211609,
+        "upper": 169.2130709225096,
+        "seconds": 0.5190749000030337,
+        "new_cuts": 8
+      },
+      {
+        "iteration": 2,
+        "lower": 115.4442797081897,
+        "upper": 136.2830724087688,
+        "seconds": 0.6980569000006653,
+        "new_cuts": 8
+      },
+      {
+        "iteration": 3,
+        "lower": 115.45915484145485,
+        "upper": 131.29203861225625,
+        "seconds": 0.8659406000078889,
+        "new_cuts": 8
+      },
+      {
+        "iteration": 4,
+        "lower": 115.48599146890706,
+        "upper": 115.48599146890724,
+        "seconds": 0.9520889999985229,
+        "new_cuts": 0
+      }
+    ],
+    "iterations": 4,
+    "subproblems": 64,
+    "cache_hits": 24,
+    "logic_cuts": 24
+  },
+  "second_stage_cancellation": true,
+  "log_file": "unimodal_strong_J8_I3_V2_K8_wasserstein_s2.log"
+}

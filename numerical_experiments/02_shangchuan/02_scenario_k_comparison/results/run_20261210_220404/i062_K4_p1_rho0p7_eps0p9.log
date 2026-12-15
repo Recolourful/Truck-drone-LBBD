@@ -1,0 +1,102 @@
+
+Gurobi 13.0.0 (win64) logging started Thu Dec 10 22:06:56 2026
+
+Set parameter LogFile to value "D:\Study\T-D\revision_20261202\truck-drone-all-drop\numerical_experiments\02_shangchuan\02_scenario_k_comparison\results\run_20261210_220404\i062_K4_p1_rho0p7_eps0p9.log"
+Set parameter Seed to value 0
+Set parameter MIPGap to value 0
+Set parameter MIPGapAbs to value 1e-07
+Set parameter FeasibilityTol to value 1e-08
+Set parameter IntFeasTol to value 1e-08
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26300.2))
+
+CPU model: Intel(R) Core(TM) i7-10875H CPU @ 2.30GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+TimeLimit  60
+FeasibilityTol  1e-08
+IntFeasTol  1e-08
+MIPGap  0
+MIPGapAbs  1e-07
+LogToConsole  0
+
+Optimize a model with 18561 rows, 10699 columns and 95494 nonzeros (Min)
+Model fingerprint: 0x5d9fe999
+Model has 2651 linear objective coefficients and an objective constant of 5.0004399999999987e+03
+Variable types: 8059 continuous, 2640 integer (2640 binary)
+Coefficient statistics:
+  Matrix range     [3e-01, 2e+02]
+  Objective range  [1e-01, 4e+02]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+03]
+Found heuristic solution: objective 5000.4400000
+Presolve removed 17881 rows and 9524 columns
+Presolve time: 0.05s
+Presolved: 680 rows, 1175 columns, 6750 nonzeros
+Variable types: 15 continuous, 1160 integer (1160 binary)
+
+Root relaxation: objective 2.661234e+03, 746 iterations, 0.01 seconds (0.02 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 2661.23405    0   68 5000.44000 2661.23405  46.8%     -    0s
+H    0     0                    3896.4729977 2661.23405  31.7%     -    0s
+H    0     0                    2728.2772923 2661.23405  2.46%     -    0s
+H    0     0                    2728.1265919 2661.23405  2.45%     -    0s
+H    0     0                    2727.1324804 2661.23405  2.42%     -    0s
+H    0     0                    2706.5158683 2661.23405  1.67%     -    0s
+     0     0 2673.44446    0   71 2706.51587 2673.44446  1.22%     -    0s
+     0     0 2673.44446    0   50 2706.51587 2673.44446  1.22%     -    0s
+     0     0 2674.77531    0   47 2706.51587 2674.77531  1.17%     -    0s
+     0     0 2675.02777    0   47 2706.51587 2675.02777  1.16%     -    0s
+     0     0 2675.05225    0   48 2706.51587 2675.05225  1.16%     -    0s
+     0     0 2675.05296    0   49 2706.51587 2675.05296  1.16%     -    0s
+     0     0 2678.08596    0   43 2706.51587 2678.08596  1.05%     -    0s
+     0     0 2678.08596    0   42 2706.51587 2678.08596  1.05%     -    0s
+     0     0 2678.08596    0   36 2706.51587 2678.08596  1.05%     -    0s
+     0     0 2678.08596    0   53 2706.51587 2678.08596  1.05%     -    0s
+     0     0 2678.18197    0   53 2706.51587 2678.18197  1.05%     -    0s
+     0     0 2681.07366    0   36 2706.51587 2681.07366  0.94%     -    0s
+     0     0 2686.45284    0   52 2706.51587 2686.45284  0.74%     -    0s
+     0     0 2686.72447    0   39 2706.51587 2686.72447  0.73%     -    0s
+     0     0 2686.84943    0   43 2706.51587 2686.84943  0.73%     -    0s
+     0     0 2689.96703    0   33 2706.51587 2689.96703  0.61%     -    0s
+     0     0 2690.68094    0   52 2706.51587 2690.68094  0.59%     -    0s
+     0     0 2690.74774    0   52 2706.51587 2690.74774  0.58%     -    0s
+     0     0 2694.66467    0   48 2706.51587 2694.66467  0.44%     -    0s
+     0     0 2694.66467    0   30 2706.51587 2694.66467  0.44%     -    0s
+     0     0 2694.66467    0   31 2706.51587 2694.66467  0.44%     -    0s
+     0     0 2694.66467    0   30 2706.51587 2694.66467  0.44%     -    0s
+     0     0 2694.66467    0   31 2706.51587 2694.66467  0.44%     -    0s
+     0     0 2694.66467    0   41 2706.51587 2694.66467  0.44%     -    0s
+     0     0 2694.66467    0   46 2706.51587 2694.66467  0.44%     -    0s
+     0     0 2694.66467    0   48 2706.51587 2694.66467  0.44%     -    0s
+     0     0 2694.66467    0   49 2706.51587 2694.66467  0.44%     -    0s
+     0     0 2694.66467    0   49 2706.51587 2694.66467  0.44%     -    0s
+     0     0 2694.66467    0   48 2706.51587 2694.66467  0.44%     -    0s
+     0     0 2694.66467    0   50 2706.51587 2694.66467  0.44%     -    0s
+     0     0 2695.91966    0   50 2706.51587 2695.91966  0.39%     -    0s
+     0     0 2696.32185    0   51 2706.51587 2696.32185  0.38%     -    0s
+     0     0 2701.90480    0   50 2706.51587 2701.90480  0.17%     -    0s
+     0     0 2702.02900    0   50 2706.51587 2702.02900  0.17%     -    0s
+     0     0 2702.02900    0   50 2706.51587 2702.02900  0.17%     -    0s
+     0     2 2702.02900    0   50 2706.51587 2702.02900  0.17%     -    0s
+
+Cutting planes:
+  Gomory: 1
+  Cover: 7
+  MIR: 12
+  StrongCG: 3
+  GUB cover: 2
+  RLT: 1
+  Relax-and-lift: 1
+
+Explored 42 nodes (2120 simplex iterations) in 0.36 seconds (0.24 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 9: 2706.52 2706.52 2727.13 ... 5000.44
+
+Optimal solution found (tolerance 0.00e+00)
+Best objective 2.706515868331e+03, best bound 2.706515868331e+03, gap 0.0000%

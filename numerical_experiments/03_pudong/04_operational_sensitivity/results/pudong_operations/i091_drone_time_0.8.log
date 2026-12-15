@@ -1,0 +1,145 @@
+
+Gurobi 13.0.0 (win64) logging started Mon Dec 14 21:54:12 2026
+
+Set parameter LogFile to value "D:\Study\T-D\revision_20261202\truck-drone-all-drop\numerical_experiments\03_pudong\06_operational_sensitivity\results\pudong_operations\i091_drone_time_0.8.log"
+Set parameter Seed to value 0
+Set parameter MIPGap to value 0
+Set parameter MIPGapAbs to value 1e-07
+Set parameter FeasibilityTol to value 1e-08
+Set parameter IntFeasTol to value 1e-08
+Set parameter TimeLimit to value 60
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26300.2))
+
+CPU model: Intel(R) Core(TM) i7-10875H CPU @ 2.30GHz, instruction set [SSE2|AVX|AVX2]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+TimeLimit  60
+FeasibilityTol  1e-08
+IntFeasTol  1e-08
+MIPGap  0
+MIPGapAbs  1e-07
+LogToConsole  0
+
+Optimize a model with 60147 rows, 51185 columns and 385642 nonzeros (Min)
+Model fingerprint: 0xda60f9b3
+Model has 6769 linear objective coefficients and an objective constant of 82500
+Variable types: 44435 continuous, 6750 integer (6750 binary)
+Coefficient statistics:
+  Matrix range     [3e-01, 8e+02]
+  Objective range  [6e-02, 8e+02]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+03]
+Found heuristic solution: objective 82500.000000
+Presolve removed 20027 rows and 10432 columns
+Presolve time: 0.76s
+Presolved: 40120 rows, 40753 columns, 174362 nonzeros
+Variable types: 34150 continuous, 6603 integer (6554 binary)
+Deterministic concurrent LP optimizer: primal and dual simplex
+Showing primal log only...
+
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+   33430    4.1666778e+03   0.000000e+00   1.848669e+05      5s
+   54264    4.0542643e+03   0.000000e+00   6.003316e+05     10s
+   72634    4.0198360e+03   0.000000e+00   1.451714e+05     15s
+   81662    3.9944747e+03   0.000000e+00   9.598203e+05     20s
+  103677    4.0176385e+03   5.335102e+04   0.000000e+00     25s
+  134342    4.0806591e+03   1.746337e+04   0.000000e+00     30s
+  135149    4.0812595e+03   0.000000e+00   0.000000e+00     30s
+Concurrent spin time: 2.21s
+
+Solved with primal simplex
+
+Root relaxation: objective 4.081259e+03, 135149 iterations, 31.86 seconds (49.05 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 4081.25946    0  102 82500.0000 4081.25946  95.1%     -   32s
+H    0     0                    8692.6157645 4081.25946  53.0%     -   32s
+H    0     0                    7194.7850784 4081.25946  43.3%     -   32s
+H    0     0                    7192.6803464 4081.25946  43.3%     -   32s
+H    0     0                    7192.6507940 4081.25946  43.3%     -   32s
+H    0     0                    7191.6302730 4081.25946  43.2%     -   33s
+H    0     0                    6450.6984719 4081.25946  36.7%     -   33s
+H    0     0                    6448.7932422 4081.25946  36.7%     -   33s
+H    0     0                    6448.6761935 4081.25946  36.7%     -   33s
+H    0     0                    5265.4135000 4081.25946  22.5%     -   33s
+H    0     0                    4517.8473328 4081.25946  9.66%     -   33s
+H    0     0                    4517.7854499 4081.25946  9.66%     -   33s
+H    0     0                    4517.7558975 4081.25946  9.66%     -   33s
+H    0     0                    4202.8216561 4081.25946  2.89%     -   33s
+H    0     0                    4200.6110876 4081.25946  2.84%     -   33s
+H    0     0                    4200.5172863 4081.25946  2.84%     -   33s
+H    0     0                    4200.5026376 4081.25946  2.84%     -   33s
+     0     0 4081.37428    0  112 4200.50264 4081.37428  2.84%     -   34s
+     0     0 4081.37428    0  125 4200.50264 4081.37428  2.84%     -   35s
+     0     0 4199.46966    0  109 4200.50264 4199.46966  0.02%     -   35s
+     0     0 4199.57671    0  119 4200.50264 4199.57671  0.02%     -   35s
+     0     0 4199.57671    0  102 4200.50264 4199.57671  0.02%     -   36s
+     0     0 4199.57671    0  121 4200.50264 4199.57671  0.02%     -   36s
+     0     0 4199.57671    0  118 4200.50264 4199.57671  0.02%     -   36s
+     0     0 4199.57671    0  120 4200.50264 4199.57671  0.02%     -   36s
+     0     0 4199.64295    0  138 4200.50264 4199.64295  0.02%     -   36s
+     0     0 4199.64371    0  144 4200.50264 4199.64371  0.02%     -   36s
+     0     0 4199.64371    0  148 4200.50264 4199.64371  0.02%     -   36s
+     0     0 4199.64371    0  149 4200.50264 4199.64371  0.02%     -   36s
+     0     0 4199.69170    0  158 4200.50264 4199.69170  0.02%     -   36s
+     0     0 4199.69170    0  102 4200.50264 4199.69170  0.02%     -   37s
+     0     0 4199.69170    0  115 4200.50264 4199.69170  0.02%     -   37s
+     0     0 4199.69170    0  115 4200.50264 4199.69170  0.02%     -   37s
+     0     0 4199.70890    0  112 4200.50264 4199.70890  0.02%     -   37s
+     0     0 4199.70911    0  118 4200.50264 4199.70911  0.02%     -   37s
+     0     0 4199.72801    0  128 4200.50264 4199.72801  0.02%     -   37s
+     0     0 4199.75025    0  161 4200.50264 4199.75025  0.02%     -   37s
+     0     0 4199.78461    0  137 4200.50264 4199.78461  0.02%     -   37s
+     0     0 4199.78463    0  137 4200.50264 4199.78463  0.02%     -   37s
+     0     0 4199.78463    0  137 4200.50264 4199.78463  0.02%     -   37s
+     0     0 4199.78463    0  130 4200.50264 4199.78463  0.02%     -   37s
+H    0     0                    4200.4592753 4199.78723  0.02%     -   37s
+H    0     0                    4200.4538088 4199.78723  0.02%     -   37s
+H    0     0                    4200.4537891 4199.78723  0.02%     -   37s
+     0     0 4199.78723    0  102 4200.45379 4199.78723  0.02%     -   37s
+H    0     0                    4200.4531297 4199.78723  0.02%     -   37s
+     0     0 4199.78723    0  118 4200.45313 4199.78723  0.02%     -   37s
+     0     0 4199.78723    0  116 4200.45313 4199.78723  0.02%     -   37s
+     0     0 4199.79425    0  139 4200.45313 4199.79425  0.02%     -   37s
+     0     0 4199.81630    0  128 4200.45313 4199.81630  0.02%     -   37s
+     0     0 4199.81996    0  130 4200.45313 4199.81996  0.02%     -   38s
+     0     0 4199.82081    0  128 4200.45313 4199.82081  0.02%     -   38s
+     0     0 4199.83447    0  130 4200.45313 4199.83447  0.01%     -   38s
+     0     0 4199.83759    0  130 4200.45313 4199.83759  0.01%     -   38s
+     0     0 4199.83759    0  130 4200.45313 4199.83759  0.01%     -   38s
+     0     0 4199.83759    0  130 4200.45313 4199.83759  0.01%     -   38s
+     0     2 4199.83759    0  130 4200.45313 4199.83759  0.01%     -   38s
+H  940   783                    4200.3546520 4199.92473  0.01%  19.2   38s
+* 1110  1032              25    4200.3166721 4199.92473  0.01%  18.8   38s
+* 1113  1029              24    4200.3152521 4199.92473  0.01%  18.8   38s
+* 2163  1322              60    4200.2950789 4199.95265  0.01%  17.0   38s
+H 2193  1252                    4200.2936590 4199.95265  0.01%  16.9   39s
+* 2495  1236              27    4200.2468151 4199.96866  0.01%  18.0   39s
+* 2531  1165              20    4200.1819664 4199.96866  0.01%  17.9   39s
+  2547  1113     cutoff   21      4200.18197 4199.96866  0.01%  17.9   40s
+* 3018   860              45    4200.1815580 4200.03188  0.00%  16.5   40s
+
+Cutting planes:
+  Gomory: 4
+  Lift-and-project: 2
+  Cover: 15
+  MIR: 49
+  StrongCG: 30
+  Flow cover: 24
+  GUB cover: 17
+  Zero half: 1
+  Relax-and-lift: 4
+
+Explored 3235 nodes (201013 simplex iterations) in 40.23 seconds (56.10 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 10: 4200.18 4200.18 4200.25 ... 4200.45
+
+Optimal solution found (tolerance 0.00e+00)
+Best objective 4.200181558000e+03, best bound 4.200181558000e+03, gap 0.0000%

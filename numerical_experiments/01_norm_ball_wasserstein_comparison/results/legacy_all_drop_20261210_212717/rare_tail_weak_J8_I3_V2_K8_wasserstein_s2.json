@@ -1,0 +1,109 @@
+{
+  "case": "rare_tail_weak_J8_I3_V2_K8",
+  "method": "wasserstein",
+  "seed": 2,
+  "status_label": "optimal",
+  "runtime_seconds": 0.6457621000008658,
+  "limit_seconds": 3600.0,
+  "risk_parameters": {
+    "rho": 0.3,
+    "epsilon": 0.9,
+    "gamma": 0.2,
+    "psi": 0.0,
+    "radius": 0.38985221455634483
+  },
+  "solver_result": {
+    "status": 2,
+    "objective": 113.84591048316702,
+    "bound": 113.84591048316679,
+    "gap": 1.997205472539578e-15,
+    "policy": {
+      "y": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "z": [
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "q": [
+      7.1204717797252215,
+      7.192332739273525,
+      7.12196375065264,
+      7.1201520218925225,
+      7.19064642101057,
+      7.12055436316416,
+      7.19548106098523,
+      7.122023920062929
+    ],
+    "runtime": 0.643509699992137,
+    "convergence": [
+      {
+        "iteration": 1,
+        "lower": 113.81161743855569,
+        "upper": 127.5023052523181,
+        "seconds": 0.4177655999956187,
+        "new_cuts": 8
+      },
+      {
+        "iteration": 2,
+        "lower": 113.82974284391616,
+        "upper": 113.89225140922547,
+        "seconds": 0.5291964999923948,
+        "new_cuts": 8
+      },
+      {
+        "iteration": 3,
+        "lower": 113.84591048316679,
+        "upper": 113.84591048316702,
+        "seconds": 0.6435041999939131,
+        "new_cuts": 0
+      }
+    ],
+    "iterations": 3,
+    "subproblems": 48,
+    "cache_hits": 16,
+    "logic_cuts": 16
+  },
+  "second_stage_cancellation": true,
+  "log_file": "rare_tail_weak_J8_I3_V2_K8_wasserstein_s2.log"
+}
